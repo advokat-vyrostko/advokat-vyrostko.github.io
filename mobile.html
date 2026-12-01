@@ -31,14 +31,24 @@
 <style id="av-line-motion">@keyframes avLineDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media(prefers-reduced-motion:no-preference){.eyebrow.av-line-visible:before,.m-eyebrow.av-line-visible:before,.hero-meta.av-line-visible>span{transform-origin:left center!important;animation:avLineDraw 3s ease-in-out both!important}}</style>
 <script defer src="/line-motion.js?v=4"></script>
 <style>
-.m-hero { background: #f6f2ea; color: #24344a; }
-.m-hero h1 { color: #23344a; }
-.m-hero h1 em, .m-hero .m-eyebrow { color: #795d36; }
-.m-hero .m-lead, .m-hero-caption { color: #475362; }
-.m-hero .m-secondary { color: #29394a; }
-.m-hero .m-button { background: #29394a; border-color: #29394a; color: white; }
-.m-hero .m-button:hover, .m-hero .m-button:focus-visible { background: #3d4b59; }
-.m-photo-frame:after { background: linear-gradient(90deg, rgba(24,24,26,.74), rgba(24,24,26,.54) 32%, transparent 63%); }
+.m-header, .m-hero {
+  --intro-ink: #26394a;
+  --intro-accent: #756044;
+  color: var(--intro-ink);
+}
+.m-header { background: #e9edf0; border-bottom-color: #cbd2d6; }
+.m-brand strong, .m-menu, .m-nav a { color: var(--intro-ink); }
+.m-brand small { color: #566574; }
+.m-menu, .m-nav a { border-color: #b8c3cb; }
+.m-menu:hover, .m-menu:focus-visible { background: #dce3e7; }
+.m-hero { background: linear-gradient(160deg, #e9edf0, #f6f7f6 52%, #e4e9eb); }
+.m-hero h1, .m-hero .m-secondary { color: var(--intro-ink); }
+.m-hero h1 em, .m-hero .m-eyebrow { color: var(--intro-accent); }
+.m-hero .m-lead, .m-hero-caption { color: #475764; }
+.m-hero .m-button { background: var(--intro-ink); color: white; border-color: transparent; box-shadow: none; }
+.m-hero .m-button:hover, .m-hero .m-button:focus-visible { background: #394d5e; }
+.m-photo-frame:after { background: linear-gradient(90deg, rgba(21,30,37,.74), rgba(21,30,37,.54) 32%, transparent 63%); }
+.m-photo-frame .m-hero-photo { margin-top: 0; }
 .m-hero-caption { display: flex; align-items: center; gap: 8px; }
 .m-hero-caption .m-naau { flex: 0 0 44px; height: 44px; display: grid; place-items: center; }
 .m-naau img { display: block; width: 36px; height: 36px; }
