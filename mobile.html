@@ -31,24 +31,23 @@
 <style id="av-line-motion">@keyframes avLineDraw{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media(prefers-reduced-motion:no-preference){.eyebrow.av-line-visible:before,.m-eyebrow.av-line-visible:before,.hero-meta.av-line-visible>span{transform-origin:left center!important;animation:avLineDraw 3s ease-in-out both!important}}</style>
 <script defer src="/line-motion.js?v=4"></script>
 <style>
-.m-header, .m-hero {
-  --intro-ink: #26394a;
-  --intro-accent: #756044;
-  color: var(--intro-ink);
-}
-.m-header { background: #e9edf0; border-bottom-color: #cbd2d6; }
-.m-brand strong, .m-menu, .m-nav a { color: var(--intro-ink); }
-.m-brand small { color: #566574; }
-.m-menu, .m-nav a { border-color: #b8c3cb; }
-.m-menu:hover, .m-menu:focus-visible { background: #dce3e7; }
-.m-hero { background: linear-gradient(160deg, #e9edf0, #f6f7f6 52%, #e4e9eb); }
-.m-hero h1, .m-hero .m-secondary { color: var(--intro-ink); }
-.m-hero h1 em, .m-hero .m-eyebrow { color: var(--intro-accent); }
-.m-hero .m-lead, .m-hero-caption { color: #475764; }
-.m-hero .m-button { background: var(--intro-ink); color: white; border-color: transparent; box-shadow: none; }
-.m-hero .m-button:hover, .m-hero .m-button:focus-visible { background: #394d5e; }
-.m-photo-frame:after { background: linear-gradient(90deg, rgba(21,30,37,.74), rgba(21,30,37,.54) 32%, transparent 63%); }
+body { --ink: #302e2b; --navy: #35322e; --deep: #383530; --muted: #635f59; }
+.m-header, .m-hero { background: #faf9f6; color: var(--ink); }
+.m-header { border-bottom-color: #dedbd4; }
+.m-brand strong, .m-menu, .m-nav a, .m-hero h1, .m-hero .m-secondary { color: var(--ink); }
+.m-brand small, .m-hero .m-lead, .m-hero-caption { color: #55514b; }
+.m-menu, .m-nav a { border-color: #c9c5bd; }
+.m-menu:hover, .m-menu:focus-visible { background: #efede8; }
+.m-hero h1 em, .m-hero .m-eyebrow { color: #79613d; }
+.m-hero .m-button { background: #393632; color: white; border-color: transparent; box-shadow: none; }
+.m-hero .m-button:hover, .m-hero .m-button:focus-visible { background: #504b43; }
+.m-photo-frame, .m-gallery .m-office-location { background: #393632; }
+.m-photo-frame:after { background: linear-gradient(90deg, rgba(28,27,24,.74), rgba(28,27,24,.54) 32%, transparent 63%); }
 .m-photo-frame .m-hero-photo { margin-top: 0; }
+.m-gallery .m-office-location:after { background: linear-gradient(180deg, transparent, rgba(28,27,24,.25) 28%, rgba(28,27,24,.88)); }
+.m-gallery .m-office-entrance:after { background: linear-gradient(180deg, transparent 38%, rgba(28,27,24,.18) 55%, rgba(28,27,24,.86)); }
+.m-contact { background: var(--deep); }
+.m-footer { background: #2c2a27; color: #e0dcd5; }
 .m-hero-caption { display: flex; align-items: center; gap: 8px; }
 .m-hero-caption .m-naau { flex: 0 0 44px; height: 44px; display: grid; place-items: center; }
 .m-naau img { display: block; width: 36px; height: 36px; }
