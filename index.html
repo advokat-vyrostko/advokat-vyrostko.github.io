@@ -49,6 +49,21 @@
   .portfolio-hero .hero-photo{left:calc(43% + 24px);}
 }
 </style>
+<style id="tablet-landscape-photo-stability">
+/* Keep the wide tablet crop independent of browser toolbar height. */
+@media screen and (min-width:1151px) and (max-width:1500px) and (orientation:landscape) and (hover:none) and (pointer:coarse){
+  .portfolio-hero .hero-photo{
+    inset:0 -24px 0 calc(43% + 24px);
+    background-size:100% auto;
+    background-position:center 65%;
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,black 24%);
+    mask-image:linear-gradient(to right,transparent 0%,black 24%);
+    transition:none;
+    animation:none;
+    transform:none;
+  }
+}
+</style>
 <style id="av-blue-tone-preview">@media screen and (min-width:681px) and (max-width:1150px){.portfolio-header{background:linear-gradient(110deg,#1b3048,#192b40)!important;border-bottom:1px solid rgba(198,170,128,.35)!important}.portfolio-hero{background:#14283f!important}.portfolio-hero .hero-shade{background:linear-gradient(90deg,#14283f 0%,rgba(20,40,63,.98) 30%,rgba(20,40,63,.78) 49%,rgba(20,40,63,.19) 68%,rgba(20,40,63,.12) 100%)!important}.portfolio-hero .hero-copy h1 em,.portfolio-hero .hero-copy .eyebrow{color:#c6aa80!important}}</style>
 <style id="tablet-portrait-header-contrast">
 @media screen and (min-width:681px) and (max-width:1150px) and (orientation:portrait){
